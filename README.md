@@ -2,7 +2,7 @@
 <img align='right' src="https://media.giphy.com/media/ieyl9zmCjO4b4t6qoY/giphy.gif" width="230">
 
 <p><em>Aspiring Software Developer | Computer Science Student 🎓 <br>
-Currently learning the MERN stack and exploring full-stack development 💻
+Exploring AI/ML & Full-Stack Development (MERN)  🚀
 </em></p>
 
 <!-- LinkedIn badge -->
@@ -20,6 +20,8 @@ const likitha = {
   pronouns: "she/her",
   code: [C++, Java, JavaScript, Python, HTML, CSS, SQL],
   tools: [React, Node, MongoDB, Express, Git, GitHub, Bootstrap],
-  interests: ["Full-Stack Web Development", "Cybersecurity", "Blockchain"],
-  challenge: "Learning MERN stack & building real-world projects #LearningAndGrowingEveryDay"
+  interests: ["Full-Stack Web Development","Artificial Intelligence & Machine Learning", "Cybersecurity", "Blockchain"],
+  learning: ["Machine Learning", "AI Fundamentals", "Data Analysis"],
+  currentFocus: "Building real-world MERN & ML projects to strengthen problem-solving and system design skills",
+  challenge: " #LearningAndGrowingEveryDay"
 }
