@@ -9,7 +9,7 @@ Exploring AI/ML & Full-Stack Development (MERN)  🚀
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=LinkedIn&logoColor=white&link=https://www.linkedin.com/in/likitha-kodidela/)](https://www.linkedin.com/in/likitha-kodidela/)
 
 <!-- Portfolio -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-brightgreen?style=flat-square&logo=github)](https://likithakodidela.github.io/Portfolio/)
+<!--[![Portfolio](https://img.shields.io/badge/Portfolio-View-brightgreen?style=flat-square&logo=github)](https://likithakodidela.github.io/Portfolio/)-->
 
 ---
 
