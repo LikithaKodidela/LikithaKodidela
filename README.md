@@ -20,8 +20,8 @@ const likitha = {
   pronouns: "she/her",
   code: [C++, Java, JavaScript, Python, HTML, CSS, SQL],
   tools: [React, Node, MongoDB, Express, Git, GitHub, Bootstrap],
-  interests: ["Full-Stack Web Development","Artificial Intelligence & Machine Learning", "Cybersecurity", "Blockchain"],
+  interests: ["Full-Stack Web Development","Artificial Intelligence & Machine Learning", "Cybersecurity"],
   learning: ["Machine Learning", "AI Fundamentals", "Data Analysis"],
-  currentFocus: "Building real-world MERN & ML projects to strengthen problem-solving and system design skills",
+  currentFocus: "Building real-world MERN & ML projects to strengthen problem-solving ",
   challenge: " #LearningAndGrowingEveryDay"
 }
